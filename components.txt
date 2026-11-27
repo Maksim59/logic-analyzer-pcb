@@ -1,0 +1,9 @@
+This is for STM32 Based logic analyzer
+
+
+
+Compute - stm32h7r3a8
+https://www.digikey.ca/en/products/detail/stmicroelectronics/STM32H7R3V8T6/22486039?s=N4IgTCBcDaIMoBUCyBmMALA7CAugXyA
+$13.84
+
+
