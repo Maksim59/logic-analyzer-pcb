@@ -2,8 +2,16 @@ This is for STM32 Based logic analyzer
 
 
 
-Compute - stm32h7r3a8
+Compute - stm32h7r3v8
 https://www.digikey.ca/en/products/detail/stmicroelectronics/STM32H7R3V8T6/22486039?s=N4IgTCBcDaIMoBUCyBmMALA7CAugXyA
-$13.84
+$13.84 - 1
 
 
+Connection - USB - UJ20-C-H-G-SMT-1-P16-TR
+https://www.digikey.ca/en/products/detail/same-sky-formerly-cui-devices/UJ20-C-H-G-SMT-1-P16-TR/24818576?s=N4IgjCBcoEwBxVAYygMwIYBsDOBTANCAPZQDaIALGHAMwCcArCALqEAOALlCAMocBOASwB2AcxABfCYRhkQAVR4AhAAQBhFhKA
+$0.73 - 1
+
+
+Memory - SPI NOR FLASH - AT25SF081B-SSHB-T
+https://www.renesas.com/en/document/dst/at25sf081b-datasheet
+$1.25 - 1
