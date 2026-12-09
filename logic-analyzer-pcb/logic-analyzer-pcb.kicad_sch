@@ -3,11 +3,11 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "1b2f4b2e-80e9-47bc-887c-4d3034089655")
-	(paper "A2")
+	(paper "A3")
 	(lib_symbols)
 	(rectangle
-		(start 37.846 48.006)
-		(end 77.724 81.534)
+		(start 39.116 36.322)
+		(end 59.69 70.866)
 		(stroke
 			(width 0.5)
 			(type dash)
@@ -17,9 +17,19 @@
 		)
 		(uuid "15bb4cab-b865-4f1e-aabb-7d93832522cf")
 	)
+	(text "Add TVS and ESD protection to USB"
+		(exclude_from_sim no)
+		(at 42.164 -72.644 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+		)
+		(uuid "4503844f-453d-430f-93a8-987bc97b63c6")
+	)
 	(text "USB Interface"
 		(exclude_from_sim no)
-		(at 56.642 40.894 0)
+		(at 51.308 30.226 0)
 		(effects
 			(font
 				(size 4 4)
@@ -31,7 +41,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.914 56.388) (xy 82.804 56.388)
+			(xy 55.88 45.72) (xy 64.77 45.72)
 		)
 		(stroke
 			(width 0)
@@ -41,7 +51,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.914 71.628) (xy 82.804 71.628)
+			(xy 55.88 60.96) (xy 64.77 60.96)
 		)
 		(stroke
 			(width 0)
@@ -49,9 +59,19 @@
 		)
 		(uuid "111e1530-a52d-4aef-bad2-8a382fc65119")
 	)
+	(polyline
+		(pts
+			(xy 13.97 86.36) (xy 93.98 86.36)
+		)
+		(stroke
+			(width 0.75)
+			(type dot)
+		)
+		(uuid "66241be2-c8a4-487a-879f-fad5d2d420ce")
+	)
 	(wire
 		(pts
-			(xy 73.914 66.548) (xy 82.804 66.548)
+			(xy 55.88 55.88) (xy 64.77 55.88)
 		)
 		(stroke
 			(width 0)
@@ -61,7 +81,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.914 61.468) (xy 82.804 61.468)
+			(xy 55.88 50.8) (xy 64.77 50.8)
 		)
 		(stroke
 			(width 0)
@@ -69,8 +89,18 @@
 		)
 		(uuid "d3229ebc-7595-4395-b2b8-98fc680e4edf")
 	)
+	(polyline
+		(pts
+			(xy 93.98 12.7) (xy 93.98 86.36)
+		)
+		(stroke
+			(width 0.75)
+			(type dot)
+		)
+		(uuid "f478d221-096c-4559-9fea-efd1703c76ac")
+	)
 	(label "D-"
-		(at 82.804 66.548 0)
+		(at 64.77 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -80,7 +110,7 @@
 		(uuid "0eeb81ad-67ed-49e0-a01b-b4e1e433a1ae")
 	)
 	(label "5V"
-		(at 82.804 56.388 0)
+		(at 64.77 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -89,8 +119,20 @@
 		)
 		(uuid "1ba66a0d-ad11-420d-bfc7-fc60b5048b82")
 	)
+	(label "Notes:"
+		(at 1.27 -82.55 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ec1b2a5-9ce1-4435-90ac-d6000469cf8e")
+	)
 	(label "GND"
-		(at 82.804 71.628 0)
+		(at 64.77 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -100,7 +142,7 @@
 		(uuid "c28b811d-6d2b-4673-9f6f-6835dc65095b")
 	)
 	(label "D+"
-		(at 82.804 61.468 0)
+		(at 64.77 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -110,8 +152,8 @@
 		(uuid "eeaa2918-4e46-4bbd-a360-f51c77d513e3")
 	)
 	(sheet
-		(at 41.91 54.61)
-		(size 32.004 19.177)
+		(at 43.18 43.942)
+		(size 12.7 19.177)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -126,7 +168,7 @@
 		)
 		(uuid "9d0a20d3-826e-4bad-9d78-e8e2843d2311")
 		(property "Sheetname" "usb.interface"
-			(at 41.91 54.0334 0)
+			(at 43.18 43.3654 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -139,7 +181,7 @@
 			)
 		)
 		(property "Sheetfile" "usb-interface.kicad_sch"
-			(at 41.91 74.3716 0)
+			(at 43.18 63.7036 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -150,7 +192,7 @@
 			)
 		)
 		(pin "5V" output
-			(at 73.914 56.388 0)
+			(at 55.88 45.72 0)
 			(uuid "7a556875-708c-4fd3-b84b-5f4cfe142627")
 			(effects
 				(font
@@ -160,7 +202,7 @@
 			)
 		)
 		(pin "GND" output
-			(at 73.914 71.628 0)
+			(at 55.88 60.96 0)
 			(uuid "76733611-12f2-489a-bbda-4c5f5326cce3")
 			(effects
 				(font
@@ -170,7 +212,7 @@
 			)
 		)
 		(pin "D+" output
-			(at 73.914 61.468 0)
+			(at 55.88 50.8 0)
 			(uuid "8a2ba8c3-cc3c-4df0-829e-38bced4e6298")
 			(effects
 				(font
@@ -180,7 +222,7 @@
 			)
 		)
 		(pin "D-" output
-			(at 73.914 66.548 0)
+			(at 55.88 55.88 0)
 			(uuid "c7e00e4f-389d-4f07-b154-2bb41081d85c")
 			(effects
 				(font
@@ -198,7 +240,7 @@
 		)
 	)
 	(sheet
-		(at 222.504 75.946)
+		(at 167.894 93.726)
 		(size 74.93 64.516)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -214,7 +256,7 @@
 		)
 		(uuid "b0b8f552-8ea1-4971-8ea9-996e555da0de")
 		(property "Sheetname" "stmh7.interface"
-			(at 222.504 75.2344 0)
+			(at 167.894 93.0144 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -225,7 +267,7 @@
 			)
 		)
 		(property "Sheetfile" "stmh7.interface.kicad_sch"
-			(at 222.504 141.0466 0)
+			(at 167.894 158.8266 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
