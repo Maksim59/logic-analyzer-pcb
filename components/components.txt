@@ -4,6 +4,8 @@ This is for STM32 Based logic analyzer
 
 Compute - stm32h7r3v8
 https://www.digikey.ca/en/products/detail/stmicroelectronics/STM32H7R3V8T6/22486039?s=N4IgTCBcDaIMoBUCyBmMALA7CAugXyA
+
+Application Notes - https://www.st.com/resource/en/application_note/an5935-getting-started-with-stm32h7rx7sx-mcus-hardware-development-stmicroelectronics.pdf 
 $13.84 - 1
 
 
@@ -15,3 +17,8 @@ $0.73 - 1
 Memory - SPI NOR FLASH - AT25SF081B-SSHB-T
 https://www.renesas.com/en/document/dst/at25sf081b-datasheet
 $1.25 - 1
+
+
+LDO - 3V3 Output - TCR2EF33
+https://toshiba.semicon-storage.com/info/TCR2EF45_datasheet_en_20190620.pdf?did=13794&prodName=TCR2EF45
+$0.22 - 1

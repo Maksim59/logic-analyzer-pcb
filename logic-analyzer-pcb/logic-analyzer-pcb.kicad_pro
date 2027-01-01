@@ -661,7 +661,7 @@
         "uuid": "1b2f4b2e-80e9-47bc-887c-4d3034089655"
       }
     ],
-    "used_designators": "U1-2,R1-4,J1,C1-21,D1-3,#PWR1-3",
+    "used_designators": "U1-4,R1-7,J1-2,C1-27,D1-4,#PWR1-3,Y1,XTAL1,SW1-2",
     "variants": []
   },
   "sheets": [
@@ -676,6 +676,18 @@
     [
       "b0b8f552-8ea1-4971-8ea9-996e555da0de",
       "stmh7.interface"
+    ],
+    [
+      "bd61c2f1-5035-4bd8-a627-ec253a03c838",
+      "LDO_3V3"
+    ],
+    [
+      "f42376cd-ed8b-4cd5-9713-54a9f938b4fd",
+      "spi.flash.inteface"
+    ],
+    [
+      "dfa7bfb9-dac0-4c57-bd4d-31bc8dcb7385",
+      "stm_peri_out"
     ]
   ],
   "text_variables": {},
